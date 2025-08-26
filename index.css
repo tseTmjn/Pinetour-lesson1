@@ -1,0 +1,253 @@
+* {
+  margin: 0;
+}
+.bebas {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  background-color: aqua;
+}
+.white {
+  color: white;
+}
+.section1 {
+  background-image: url("/HeroImage.jpg\ 15-09-41-111.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 773px;
+  padding: 30px;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-around;
+}
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+}
+
+.links {
+  gap: 42px;
+}
+.circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: white;
+}
+.gold {
+  font-size: 80px;
+  color: rgba(232, 237, 242, 0.72);
+}
+.silver {
+  font-size: 250px;
+  color: rgba(253, 253, 254, 0.98);
+}
+.all {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.section2 {
+  background-color: #d8e4e9;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Baigali {
+  display: flex;
+  justify-content: space-around;
+  gap: 40px;
+  height: 250px;
+}
+.Terhiin {
+  background-image: url(Terhin.png);
+  width: 270px;
+  height: 370px;
+  background-size: cover;
+  border-radius: 8%;
+}
+.Monastery {
+  background-image: url(Manastery.png);
+  width: 270px;
+  height: 370px;
+  border: radius 8%;
+  background-size: cover;
+}
+.Khuvsgul {
+  background-image: url(Khuvsgul.png);
+  width: 270px;
+  height: 370px;
+  border: radius 8%;
+  background-size: cover;
+}
+.Arkhangai {
+  background-image: url(Arkhangai.png);
+  width: 270px;
+  height: 370px;
+  border-radius: 8%;
+  background-size: cover;
+}
+.AA {
+  font-size: 37px;
+  color: rgba(253, 253, 254, 0.8);
+  border-radius: 40px;
+  text-align: center;
+  text-transform: uppercase;
+  box-shadow: -8px -8px 0 0 rgba(31, 114, 170, 0.46),
+    8px 8px 0 0 rgba(41, 114, 139, 0.25);
+}
+.section3 {
+  background-image: url(Roadmap\ image.png);
+  height: 902px;
+  background-size: cover;
+}
+.Ok {
+  color: #000000;
+  text-align: center;
+  font-family: Inter;
+  font-size: 42px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.Ok1 {
+  color: rgba(24, 24, 27, 0.7);
+  text-align: center;
+  font-family: Inter;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+  align-items: center;
+}
+.map1 {
+  display: flex;
+  height: 112px;
+  padding: 30px 30px 30px 0;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 120px;
+  background: #eee9d9;
+}
+.tag1 {
+  display: flex;
+}
+
+.map2 {
+  display: flex;
+  height: 112px;
+  padding: 30px 30px 30px 0;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 120px;
+  background: #eee9d9;
+}
+.map3 {
+  display: flex;
+  height: 112px;
+  padding: 30px 30px 30px 0;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 120px;
+  background: rgba(139, 184, 193, 0.8);
+}
+.map4 {
+  display: flex;
+  height: 112px;
+  padding: 30px 30px 30px 0;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 120px;
+  background: rgba(170, 216, 215, 0.8);
+}
+.map4 {
+  display: flex;
+  height: 112px;
+  padding: 30px 30px 30px 0;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 120px;
+  background: rgba(139, 192, 189, 0.8);
+}
+.map5 {
+  display: flex;
+  height: 112px;
+  padding: 30px 30px 30px 0px;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 120px;
+  background: rgba(151, 204, 224, 0.8);
+}
+.bugd {
+  display: flex;
+  flex-direction: column;
+  display: flex;
+  width: 513px;
+  height: 112px;
+  padding: 30px 30px 30px 0px;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+}
+.pin {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  right: 380px;
+}
+.pin1 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  right: 170px;
+  top: 1710px;
+}
+.pin2 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+}
+.pin3 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+}
+
+.hov {
+  width: 245.341px;
+  height: 245px;
+  transform: rotate(-5deg);
+  border-radius: 1000px;
+  background: linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.1) 0%,
+      rgba(0, 0, 0, 0.1) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(157, 184, 218, 0.2) 0%,
+      rgba(157, 184, 218, 0.2) 100%
+    ),
+    url(<path-to-image>) lightgray 50% / cover no-repeat;
+  box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.16);
+}
+.q {
+  position: ;
+  right: 170px;
+  top: 1710px;
+}
